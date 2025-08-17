@@ -1,0 +1,26 @@
+<html>
+	<head>
+		<title>Birthday Countdown App</title>
+
+		<link rel="stylesheet" href="style.css"/>
+		<script src="script.js"></script>
+	</head>
+	<body>
+
+ 	<div class="container">
+	<h2>🎂 Birthday Countdown 🎉</h2>
+    
+	<form onsubmit="calculateDays(event)">
+		<label for="birthday">Enter your birthday (DD-MM-YYYY):</label>
+		<input type="text" id="birthday" placeholder="e.g. 20-09-2004" required>
+      		<br>
+      		<button type="submit">Check Days</button>
+    	</form>
+
+    	<p id="error"></p>
+    	<p id="result"></p>
+   	<p id="extra"></p>
+  	</div>
+
+	</body>
+<html>
